@@ -1,0 +1,114 @@
+body{
+    min-height: 100vh;
+}
+
+#header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color:white;
+    height:133px;
+}
+
+#training-header{
+    background-color: red;
+}
+
+#nav-list{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    list-style: none;
+    font-size: 25px;
+}
+
+
+
+.navLi{
+    border:grey solid 2px;
+    padding:10px;
+}
+
+#main-container{
+    display:flex;
+    flex-direction: column;
+}
+
+#page-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#offer{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+}
+
+#offer-list{
+    border:1px solid black;
+    padding:50px
+}
+
+#offer-title{
+    background-color: aqua;
+}
+
+#workout-plans{
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+}
+
+#workout-plans-title{
+    background-color: aqua;
+}
+
+#workout-explanation{
+    display: flex;
+    gap:10px
+}
+
+#first-point{
+    border: 1px solid black;
+    width:200px;
+    padding:50px
+}
+
+#second-point{
+    border: 1px solid black;
+    padding:50px;
+    width:200px
+}
+
+#nutrition{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#nutrition-title{
+    background-color: aqua;
+}
+
+#nutrition-explanation{
+    border:1px solid black;
+    padding: 50px;
+    width:300px
+}
+
+#training-packages{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+}
+
+#training-packages-title{
+    background-color: aqua;
+}

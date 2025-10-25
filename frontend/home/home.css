@@ -1,0 +1,83 @@
+
+#header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color:white
+}
+
+#home-header{
+    background-color: red;
+}
+
+ul{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    list-style: none;
+    font-size: 25px;
+}
+
+.navLi{
+    border:grey solid 2px;
+    padding:10px;
+}
+
+
+
+.main-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:50px;
+    background-color:gray
+}
+
+
+.summaryUl{
+    display: flex;
+    flex-direction: column;
+    gap:20px
+}
+
+.summaryLi{
+    width:fit-content;
+    border:10px solid black;
+    padding: 10px;
+    font-size:24px;
+}
+
+.image-container img{
+ max-width:500px;
+ height:auto;
+ border:3px solid grey
+}
+
+#shred{
+    color:black;
+    background-color: red;
+}
+
+#impact{
+    color:#D7263D;
+    background-color: aqua;
+
+}
+
+#love{
+    color:#FF007F;
+    background-color: pink;
+}
+
+#footer{
+    background-color: black;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-top:2px solid grey;
+    width: 100%;
+    position:relative;
+    clear:both
+
+}

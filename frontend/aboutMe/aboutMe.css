@@ -1,0 +1,67 @@
+#header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color:white
+}
+
+#about-me-header{
+  background-color: red;
+}
+
+ul{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    list-style: none;
+    font-size: 25px;
+}
+
+.navLi{
+    border:grey solid 2px;
+    padding:10px;
+}
+
+.mainContainer{
+    /* max-width: 1000px; */
+    max-height: 1000px;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: beige;
+}
+
+.rowone{
+    display: flex;
+    gap:100px;
+    justify-content: center;
+    align-items: center;
+    border: solid green 3px;
+}
+
+#image-container{
+    border-radius:50%;
+    height:200px;
+    width:200px;
+    
+}
+
+#about-me-text{
+    max-width: 300px;
+    border: solid black 5px;
+    padding: 20px;
+
+}
+
+#button-container{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    margin-top:50px
+}
+
+#learn-more-button{
+    height:100px;
+    width:100px;
+}
