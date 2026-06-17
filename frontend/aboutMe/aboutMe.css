@@ -32,7 +32,7 @@ ul{
     background-color: beige;
 }
 
-.rowone{
+.row-one{
     display: flex;
     gap:100px;
     justify-content: center;
@@ -65,3 +65,34 @@ ul{
     height:100px;
     width:100px;
 }
+
+.row-two{
+    display: flex;
+    gap:100px;
+    justify-content: center;
+    align-items: center;
+    border: solid green 3px;
+    opacity:0;
+    position: relative;
+    bottom:90px;
+}
+
+#learn-more-button-two{
+    opacity:0;
+    height:100px;
+    width:100px;
+}
+
+.row-three{
+    display: flex;
+    gap:100px;
+    justify-content: center;
+    align-items: center;
+    border: solid green 3px;
+    opacity: 0;
+    position: relative;
+    bottom:90px;
+}
+
+
+
