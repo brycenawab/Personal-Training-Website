@@ -8,11 +8,6 @@ body{
     align-items: center;
     background-color: #000;
     color:white;
-    height:133px;
-}
-
-#login-header{
-    background-color: red;
 }
 
 ul{
@@ -23,7 +18,10 @@ ul{
     font-size: 25px;
 }
 
-
+#login-header{
+    background-color: red;
+    
+}
 
 .navLi{
     border:grey solid 2px;

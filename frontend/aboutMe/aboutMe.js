@@ -5,7 +5,7 @@ const rowThree = document.querySelector(".row-three")
 
 learnMoreButton.addEventListener("click" , ()=>{
 
-    rowTwo.style.opacity = 1;
+    rowTwo.classList.add('row-two-active');
     learnMoreButton.style.opacity = 0;
     learnMoreButtonTwo.style.opacity = 1;
 })
@@ -14,7 +14,7 @@ learnMoreButtonTwo.addEventListener("click" , ()=>{
 
     // remove button
     learnMoreButtonTwo.style.opacity = 0;
-    rowThree.style.opacity = 1;
+    rowThree.classList.add('row-three-active');
 
 
 
